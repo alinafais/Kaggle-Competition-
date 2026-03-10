@@ -39,6 +39,19 @@ whether a tweet describes the tweeter performing moderate-to-high physical activ
 └── README.md
 ```
 
+## Data
+
+Dataset files are included in this repository:
+
+| File | Description |
+|---|---|
+| `WN26_PA_training_tweets.txt` | 4,000 labeled training tweets |
+| `WN26_PA_training_labels.txt` | Training labels (0 or 1) |
+| `WN26_PA_test_tweets.txt` | 1,000 unlabeled test tweets |
+| `WN26_PA_training_tweets_skew10.txt` | Skewed dataset (~10% positive) |
+| `WN26_PA_training_labels_skew10.txt` | Skewed dataset labels |
+| `WN26_sample_output.txt` | Sample submission format |
+
 ## How to Run
 
 1. Open `LHS712_W26_ActivityTweet_Classifier.ipynb` in Google Colab
