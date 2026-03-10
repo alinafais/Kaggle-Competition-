@@ -34,14 +34,14 @@ whether a tweet describes the tweeter performing moderate-to-high physical activ
 ## Repository Structure
 ```
 ├── LHS712_W26_ActivityTweet_Classifier.ipynb   # Full Colab notebook
-├── submission.csv             # Kaggle submission file
-├── Report.docx    # Canvas report
+├── submission.csv                              # Kaggle submission file
+├── Report.docx    
 └── README.md
 ```
 
 ## How to Run
 
-1. Open `.ipynb` in Google Colab
+1. Open `LHS712_W26_ActivityTweet_Classifier.ipynb` in Google Colab
 2. Enable GPU: Runtime → Change runtime type → T4 GPU
 3. Upload the dataset files when prompted
 4. Run all cells in order
