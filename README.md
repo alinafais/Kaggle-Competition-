@@ -33,9 +33,9 @@ whether a tweet describes the tweeter performing moderate-to-high physical activ
 
 ## Repository Structure
 ```
-├── LHS712_Assignment2.ipynb   # Full Colab notebook
+├── LHS712_W26_ActivityTweet_Classifier.ipynb   # Full Colab notebook
 ├── submission.csv             # Kaggle submission file
-├── Assignment2_Report.docx    # Canvas report
+├── Report.docx    # Canvas report
 └── README.md
 ```
 
