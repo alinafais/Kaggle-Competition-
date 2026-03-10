@@ -41,7 +41,7 @@ whether a tweet describes the tweeter performing moderate-to-high physical activ
 
 ## How to Run
 
-1. Open `LHS712_Assignment2.ipynb` in Google Colab
+1. Open `.ipynb` in Google Colab
 2. Enable GPU: Runtime → Change runtime type → T4 GPU
 3. Upload the dataset files when prompted
 4. Run all cells in order
@@ -51,7 +51,7 @@ whether a tweet describes the tweeter performing moderate-to-high physical activ
 - 4,000 labeled training tweets
 - 1,000 unlabeled test tweets  
 - Skewed dataset (~10% positive) for imbalance experiments
-- Source: University of Michigan LHS 712 W26
+- Source: University of Michigan (NLP)
 
 ## Tech Stack
 
